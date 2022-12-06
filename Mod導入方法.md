@@ -1,4 +1,3 @@
-# Civ6 MOD 導入方法
 ## Steam ワークショップから導入する場合（Steam限定）
 1. [Steam Workshop](https://steamcommunity.com/app/289070/workshop/) にアクセスし、欲しいMODを探す。
 2. MOD詳細ページにて、「サブスクライブ」をクリック → 表示が「サブスクライブ中」となったことを確認。
