@@ -10,9 +10,9 @@
 
 1. MODをダウンロード（.zipや.rar形式がほとんどです。）
 2. ダウンロードしたファイルを解凍
-3. ファイルを以下のディレクトリに配置
-    * Steam: C:\Users\<ユーザー名>\Documents\My Games\Sid Meier's Civilization VI\Mods\
-    * Epic: C:\Users\<ユーザー名>\Documents\My Games\Sid Meier's Civilization VI (Epic)\Mods\
+3. ファイルをPCの以下のディレクトリに配置
+    * Steam版: C:\Users\<ユーザー名>\Documents\My Games\Sid Meier's Civilization VI\Mods\
+    * Epic版: C:\Users\<ユーザー名>\Documents\My Games\Sid Meier's Civilization VI (Epic)\Mods\
 4. ※Windows初回起動時/ゲームインストール時の設定により異なる場合がある。
 5. ゲーム起動
 6. トップメニューの [追加コンテンツ] に移動
