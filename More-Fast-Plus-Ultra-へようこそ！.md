@@ -30,7 +30,7 @@ Civ6 というゲームは、1ゲームを非常に長い時間をかけてプ�
 
 # どうやって使うの？
 ## ダウンロード
-[ここをクリック](https://github.com/PublicTsukun/MoreFastPlusUltra/archive/refs/tags/1.0.0.zip)
+[ここをクリック](https://github.com/PublicTsukun/MoreFastPlusUltra/archive/refs/tags/1.1.0.zip)
 
 ## Mod導入方法  
 1. MODをダウンロード（.zipや.rar形式がほとんどです。）
