@@ -36,6 +36,7 @@ Civ6 というゲームは、1ゲームを非常に長い時間をかけてプ�
     * Epic版: C:\Users\<ユーザー名>\Documents\My Games\Sid Meier's Civilization VI (Epic)\Mods\
     * ※「C:\Users\<ユーザー名>\Documents\」がわからない人は、エクスプローラーを開いて、左に「ドキュメント」というのがないか確認してみてね。そこ！
     * ※Windows初回起動時/ゲームインストール時の設定により異なる場合がある。
+![mod-folder](https://user-images.githubusercontent.com/38748315/207831603-3cea4ef8-aff0-408e-8ca0-26996aac24b4.PNG)
 5. ゲーム起動
 6. トップメニューの [追加コンテンツ] に移動
 7. 必要なMODを有効化してゲームを開始
@@ -49,6 +50,7 @@ Civ6 というゲームは、1ゲームを非常に長い時間をかけてプ�
 * クインタプル： 標準の5倍の速さでゲームが進行します。
 
 ゲームを作成する際の「ゲームスピード」から選択できます。
+![mfpu-gamespeed](https://user-images.githubusercontent.com/38748315/207831607-fee9070d-5c66-4df9-bfa0-a1ec0193d1cd.PNG)
 
 ### ■ユニットの移動速度
 本MODは、ユニットの移動速度を上昇させるパラメータを追加します。
@@ -56,3 +58,4 @@ Civ6 というゲームは、1ゲームを非常に長い時間をかけてプ�
 ゲームを作成する際の<br>
 [高度な設定] > [詳細設定] > 「ユニット追加移動力」<br>
 から選択できます。
+![mfpu-unitmovement](https://user-images.githubusercontent.com/38748315/207831623-9fa166d6-8124-48c6-aa1d-56d4fa5b1738.PNG)
